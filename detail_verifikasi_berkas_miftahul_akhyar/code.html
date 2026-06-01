@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detail Verifikasi Berkas - SDIT Miftahul Ulum</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#40493d",
+                    "primary-fixed": "#a3f69c",
+                    "surface-container-highest": "#e0e3e5",
+                    "tertiary-fixed": "#abf4ac",
+                    "on-secondary-fixed": "#001b3d",
+                    "background": "#f7f9fb",
+                    "on-secondary-container": "#003670",
+                    "on-tertiary-fixed": "#002107",
+                    "on-tertiary-fixed-variant": "#07521d",
+                    "on-primary-container": "#cbffc2",
+                    "on-background": "#191c1e",
+                    "inverse-primary": "#88d982",
+                    "surface": "#f7f9fb",
+                    "tertiary-container": "#387b41",
+                    "primary-container": "#2e7d32",
+                    "surface-container": "#eceef0",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f2f4f6",
+                    "secondary-fixed": "#d6e3ff",
+                    "surface-variant": "#e0e3e5",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#002204",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#a9c7ff",
+                    "secondary": "#005db7",
+                    "outline": "#707a6c",
+                    "primary": "#0d631b",
+                    "on-primary-fixed-variant": "#005312",
+                    "surface-dim": "#d8dadc",
+                    "on-tertiary-container": "#c7ffc5",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "secondary-container": "#64a1ff",
+                    "tertiary-fixed-dim": "#90d792",
+                    "tertiary": "#1d622b",
+                    "inverse-surface": "#2d3133",
+                    "inverse-on-surface": "#eff1f3",
+                    "surface-tint": "#1b6d24",
+                    "on-secondary-fixed-variant": "#00468c",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#bfcaba",
+                    "surface-container-high": "#e6e8ea",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#f7f9fb",
+                    "on-surface": "#191c1e",
+                    "primary-fixed-dim": "#88d982",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "2xl": "48px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "md": "16px",
+                    "3xl": "64px",
+                    "sm": "8px",
+                    "lg": "24px",
+                    "base": "4px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Inter"],
+                    "headline-xl": ["Montserrat"],
+                    "headline-sm": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "body-sm": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg-mobile": ["Montserrat"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #bfcaba; border-radius: 10px; }
+        .preview-active { border: 2px solid #0d631b; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- Sidebar Navigation -->
+<aside class="hidden lg:flex flex-col justify-between py-xl h-screen w-72 fixed left-0 top-0 bg-surface-container-low border-r border-outline-variant/20 shadow-md">
+<div>
+<div class="px-gutter mb-xl">
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary">SDIT Miftahul Ulum</h1>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-md bg-primary-container text-on-primary-container rounded-xl px-4 py-3 mx-2 my-1 translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined">person_book</span>
+<span class="font-label-md text-label-md">Profil Siswa</span>
+</a>
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label-md text-label-md">Pembayaran</span>
+</a>
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-label-md text-label-md">Dokumen</span>
+</a>
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined">assignment_turned_in</span>
+<span class="font-label-md text-label-md">Hasil Seleksi</span>
+</a>
+</nav>
+</div>
+<div class="px-2">
+<button class="w-full flex items-center justify-center gap-md bg-tertiary-container text-on-tertiary-container py-3 rounded-xl font-label-md mb-xl">
+<span class="material-symbols-outlined">chat</span>
+                Bantuan WhatsApp
+            </button>
+<div class="border-t border-outline-variant/20 pt-md">
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 rounded-xl hover:bg-surface-container-high" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md text-label-md">Pengaturan</span>
+</a>
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 rounded-xl hover:bg-error-container text-error" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label-md text-label-md">Keluar</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-72 min-h-screen">
+<!-- Top App Bar (Header) -->
+<header class="sticky top-0 z-30 bg-surface/90 backdrop-blur-md border-b border-outline-variant/30 h-20 flex items-center px-gutter">
+<div class="flex items-center gap-md">
+<button class="lg:hidden p-2 hover:bg-surface-container-high rounded-full">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-primary">Verifikasi Dokumen</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Review berkas pendaftaran calon siswa</p>
+</div>
+</div>
+</header>
+<div class="p-gutter space-y-lg">
+<!-- Student Mini Profile Header -->
+<section class="bg-surface-container-lowest rounded-xl p-lg shadow-sm border border-outline-variant/20 flex flex-wrap gap-lg items-center justify-between">
+<div class="flex items-center gap-lg">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed flex items-center justify-center overflow-hidden">
+<img alt="Student Photo" class="w-full h-full object-cover" data-alt="A clean, professional studio portrait of a young Indonesian primary school-aged boy smiling warmly. He is wearing a neat white collared shirt against a soft, out-of-focus educational background. The lighting is bright and natural, reflecting a nurturing and optimistic educational environment with a high-key aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoDuVmXCP-QMAOQcUFs2F4cP5IEBd6uTDGwOyEa81xX_WbzXtN3N5OC7X2WJXckCFmP-5H99JgcmekHo3jbK1keZSOpBKAavb8Gn0I-APbQYMVFdpB631ktNlG0TEiohGimOBQRm1XrPBoYjf8VieHOys_0WxQnM2IEY0Hp_Z_U29z4yB5Y3UBAJoJl_Yav7mjCY6P7IZFXRbtb7uFM9ZEJIeZJ6tA2QMg8PaK4iPCCHwXwhgWuJnVUpxCjs7n-c1vYkN_jDJpv7c"/>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md">Ahmad Fathoni</h3>
+<div class="flex flex-wrap gap-md mt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-high px-3 py-1 rounded-full text-on-surface-variant">ID: PMB-2024-001</span>
+<span class="font-label-sm text-label-sm bg-secondary-container/20 text-secondary px-3 py-1 rounded-full border border-secondary-container/30">Jalur Reguler</span>
+<span class="font-label-sm text-label-sm bg-amber-100 text-amber-800 px-3 py-1 rounded-full border border-amber-200">Menunggu Verifikasi</span>
+</div>
+</div>
+</div>
+<div class="flex gap-md">
+<button class="px-6 py-3 border border-error text-error font-label-md rounded-xl hover:bg-error/5 transition-all">
+                        Tolak Pendaftaran
+                    </button>
+<button class="px-6 py-3 bg-primary text-on-primary font-label-md rounded-xl shadow-lg hover:shadow-primary/20 transition-all">
+                        Setujui Semua
+                    </button>
+</div>
+</section>
+<!-- Split View Content -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg h-[calc(100vh-280px)] min-h-[600px]">
+<!-- Left: Document Preview (8 Columns) -->
+<div class="lg:col-span-7 bg-surface-container rounded-xl overflow-hidden flex flex-col border border-outline-variant/20">
+<div class="p-md bg-surface-container-high border-b border-outline-variant/30 flex justify-between items-center">
+<span class="font-label-md text-label-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+                            Pratinjau: <span class="ml-1 text-primary" id="document-title">Kartu Keluarga (KK)</span>
+</span>
+<div class="flex gap-xs">
+<button class="p-2 hover:bg-surface-container-highest rounded-lg transition-all" title="Zoom In"><span class="material-symbols-outlined">zoom_in</span></button>
+<button class="p-2 hover:bg-surface-container-highest rounded-lg transition-all" title="Zoom Out"><span class="material-symbols-outlined">zoom_out</span></button>
+<button class="p-2 hover:bg-surface-container-highest rounded-lg transition-all" title="Rotate"><span class="material-symbols-outlined">rotate_right</span></button>
+</div>
+</div>
+<div class="flex-1 overflow-auto bg-surface-container-lowest p-xl flex items-center justify-center custom-scrollbar">
+<div class="max-w-full shadow-2xl rounded-sm border border-outline-variant/10 transition-transform duration-300" id="preview-container">
+<img alt="Document Preview" class="max-h-[800px] w-auto object-contain" data-alt="A high-resolution, top-down photograph of an official Indonesian identification document resting on a clean, white minimalist desk surface. The document has official stamps and watermarks, suggesting legal authenticity. The scene is illuminated by soft, neutral daylight coming from a window, creating a professional and trustworthy atmosphere for administrative verification." id="main-preview" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkczK-SjZfiTuHoCJeEpxtVz0M1-_eP0nDp7_RuItSZux2-yp-EFb5zpqeQCsn-J1gMZtcE5T7LSFv0pPKdKS1x7vmLFrx-DAiHZhZQ-_3SOYxVkGOR7tbTCe2kCFV4rsB2R0zw6wmMpxfO-w-P_7QAGmLh-bAbTCyxAwKVjyblEVt3vSmKyItVJxVr4jzkxiVbi_oWLR8FGJE771I9rV0vSi__Wj3C_izLS_fOnTY1imkjAzfKJuReQ6xbIAMaHfxYLcOXf2Dm_A"/>
+</div>
+</div>
+<!-- Thumbnails / Tab Document -->
+<div class="p-md bg-surface-container-high border-t border-outline-variant/30 flex gap-md overflow-x-auto pb-4">
+<button class="flex-shrink-0 w-24 h-32 bg-white rounded-lg overflow-hidden border-2 border-primary shadow-md preview-active transition-all group" onclick="changePreview('KK', 'https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?auto=format&amp;fit=crop&amp;q=80&amp;w=1200')">
+<img alt="KK" class="w-full h-full object-cover opacity-80 group-hover:opacity-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCB5x9Qu07CaWor449-yEBgDAYaIKdfVHkbSoS6Ca7nmjf30EwSny-9Y9BFXgD8cXwCuO4gYn61tjCarWlaxNfkmTMkPvlxFoF7Gme5qJC3bMOYHg54zP_fc_O6yfWNXkMDa-wz-ItPTBAhaNy0Vfkn41nf-QAu7dWp_RXxU2G8q6yl8A4lbDsEqWHlYvnJaRrzTJGzxVwF7TtNUsZGZvwKrhT8oi7T3mJkzEGtBOA3pXIla8yGz5FBnOEFTnMSEPYhrm8ayTWSOdQ"/>
+<div class="absolute bottom-0 w-full bg-primary/90 text-white text-[10px] text-center py-1 font-bold">KK</div>
+</button>
+<button class="flex-shrink-0 w-24 h-32 bg-white rounded-lg overflow-hidden border border-outline-variant transition-all hover:border-primary/50 group" onclick="changePreview('Akta Kelahiran', 'https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&amp;fit=crop&amp;q=80&amp;w=1200')">
+<img alt="Akta" class="w-full h-full object-cover opacity-60 group-hover:opacity-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJP6yUQWzTGzuQBcYnde40UgKGA_uYqp_KSbOP7EaB4YE1VpISMsWxLT63Na-RkR_-vjC-FqiZEo-u9Rbi9CJchcGOs6X_F_K6sujbALxX-wv9Mpn0YEgmMtGMrZYujISBbBBy6OemUqQyag6pD8XlT7RLVAatE_5CYUH4B1GfHPiX-ZlehqWunK800TjlJ_kWopJUV7Ou9Yjx64IFpuV7CHRrRqb8XCjZHFpIIkuo6shS80vIwei7-gijjtbbKF7bKZ8TKdU6IVY"/>
+<div class="absolute bottom-0 w-full bg-black/50 text-white text-[10px] text-center py-1">AKTA</div>
+</button>
+<button class="flex-shrink-0 w-24 h-32 bg-white rounded-lg overflow-hidden border border-outline-variant transition-all hover:border-primary/50 group" onclick="changePreview('Ijazah', 'https://images.unsplash.com/photo-1606326666430-2c4343d002aa?auto=format&amp;fit=crop&amp;q=80&amp;w=1200')">
+<img alt="Ijazah" class="w-full h-full object-cover opacity-60 group-hover:opacity-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvMkW4xjg9ne5nuZ8Orl58Nxs9AvYr5JzN0L_pYaBc33yBp9f_sfhD7ecwaCK7qvo4TKt0eMmW5eJMxRG0xlf05-qWA-nsIE4iUmO-EaxhTSCpFRIpdIFJQP_GDmw4pGK71bd1zLSVKJFRfxq3OS9dN756MVJU_t0QqQUwUtkQ2X7k69zyXYBmalZNqkGrZ8NfZIwr9i_LP4dyVe-Z0R86zDDaH0UyhXBuFj8em3IqVg_OB4s2MzsNodY49BmNPL9nZhU2ho424nQ"/>
+<div class="absolute bottom-0 w-full bg-black/50 text-white text-[10px] text-center py-1">IJAZAH</div>
+</button>
+</div>
+</div>
+<!-- Right: Verification Checklist (5 Columns) -->
+<div class="lg:col-span-5 flex flex-col gap-lg">
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm overflow-hidden flex flex-col flex-1">
+<div class="p-lg border-b border-outline-variant/30 bg-surface-container-low">
+<h4 class="font-headline-sm text-headline-sm">Checklist Verifikasi</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pastikan semua data sesuai dengan dokumen fisik.</p>
+</div>
+<div class="flex-1 overflow-y-auto p-lg space-y-xl custom-scrollbar">
+<!-- KK Checklist -->
+<div class="space-y-md">
+<div class="flex items-center gap-sm">
+<span class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-sm">1</span>
+<h5 class="font-label-md text-label-md uppercase tracking-wider text-primary">Kartu Keluarga</h5>
+</div>
+<div class="space-y-sm pl-10">
+<label class="flex items-center gap-md group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline text-primary focus:ring-primary transition-all" type="checkbox"/>
+<span class="font-body-md text-body-md group-hover:text-primary">Nama orang tua sesuai Akta</span>
+</label>
+<label class="flex items-center gap-md group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline text-primary focus:ring-primary transition-all" type="checkbox"/>
+<span class="font-body-md text-body-md group-hover:text-primary">Alamat domisili dalam zonasi</span>
+</label>
+<label class="flex items-center gap-md group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline text-primary focus:ring-primary transition-all" type="checkbox"/>
+<span class="font-body-md text-body-md group-hover:text-primary">Scan dokumen jelas (tidak blur)</span>
+</label>
+</div>
+</div>
+<!-- Akta Checklist -->
+<div class="space-y-md">
+<div class="flex items-center gap-sm">
+<span class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold text-sm">2</span>
+<h5 class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Akta Kelahiran</h5>
+</div>
+<div class="space-y-sm pl-10">
+<label class="flex items-center gap-md group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline text-primary focus:ring-primary transition-all" type="checkbox"/>
+<span class="font-body-md text-body-md group-hover:text-primary">Tempat &amp; Tanggal Lahir sesuai</span>
+</label>
+<label class="flex items-center gap-md group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline text-primary focus:ring-primary transition-all" type="checkbox"/>
+<span class="font-body-md text-body-md group-hover:text-primary">Nama Siswa lengkap &amp; benar</span>
+</label>
+</div>
+</div>
+<!-- Ijazah Checklist -->
+<div class="space-y-md">
+<div class="flex items-center gap-sm">
+<span class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold text-sm">3</span>
+<h5 class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Ijazah/SKL (Opsional)</h5>
+</div>
+<div class="space-y-sm pl-10">
+<label class="flex items-center gap-md group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline text-primary focus:ring-primary transition-all" type="checkbox"/>
+<span class="font-body-md text-body-md group-hover:text-primary">Nilai terlihat jelas</span>
+</label>
+<label class="flex items-center gap-md group cursor-pointer">
+<input class="w-5 h-5 rounded border-outline text-primary focus:ring-primary transition-all" type="checkbox"/>
+<span class="font-body-md text-body-md group-hover:text-primary">Legalisir stempel basah</span>
+</label>
+</div>
+</div>
+</div>
+<div class="p-lg bg-surface-container-low border-t border-outline-variant/30 space-y-md">
+<div>
+<label class="font-label-md text-label-md block mb-xs">Catatan untuk Orang Tua</label>
+<textarea class="w-full p-md rounded-xl border-outline-variant bg-surface-container-lowest focus:border-primary focus:ring-0 text-body-sm" placeholder="Contoh: Lampirkan scan Akta Kelahiran yang lebih jelas atau versi legalisir..." rows="3"></textarea>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<button class="flex items-center justify-center gap-xs py-3 rounded-xl border border-error text-error font-label-md hover:bg-error/5 transition-all">
+<span class="material-symbols-outlined text-[20px]">close</span>
+                                    Tolak Dokumen
+                                </button>
+<button class="flex items-center justify-center gap-xs py-3 rounded-xl bg-primary text-on-primary font-label-md shadow-md hover:shadow-primary/20 transition-all">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+                                    Verifikasi Berhasil
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="mt-2xl border-t border-outline-variant/50 bg-surface-container-highest py-xl">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-xl">
+<div class="md:col-span-2">
+<h2 class="font-headline-sm text-headline-sm font-bold text-primary mb-md">SDIT Miftahul Ulum</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+                        Membangun karakter Islami yang kuat dan berwawasan global melalui pendidikan berkualitas tinggi dan lingkungan belajar yang kondusif.
+                    </p>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface mb-md">Tautan Cepat</h3>
+<ul class="space-y-sm">
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline underline-offset-4" href="#">Tentang Sekolah</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline underline-offset-4" href="#">Kurikulum</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline underline-offset-4" href="#">Fasilitas</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface mb-md">Hukum</h3>
+<ul class="space-y-sm">
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline underline-offset-4" href="#">Kebijakan Privasi</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline underline-offset-4" href="#">Syarat &amp; Ketentuan</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter mt-xl pt-lg border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-md">
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 SDIT Miftahul Ulum - Melahirkan Generasi Qurani &amp; Berwawasan Global</p>
+<div class="flex gap-md">
+<a class="text-on-surface-variant hover:text-primary" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-on-surface-variant hover:text-primary" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+</div>
+</div>
+</footer>
+</main>
+<!-- Mobile Bottom Navigation Shell -->
+<nav class="lg:hidden fixed bottom-0 w-full z-50 rounded-t-xl bg-surface shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] flex justify-around items-center px-4 py-2 pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-[10px]">Beranda</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-5 py-1 scale-90" href="#">
+<span class="material-symbols-outlined">pending_actions</span>
+<span class="font-label-sm text-[10px]">Status</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-label-sm text-[10px]">Bayar</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-[10px]">Profil</span>
+</a>
+</nav>
+<script>
+        function changePreview(title, url) {
+            // Change title
+            document.getElementById('document-title').innerText = title;
+            // Change main image
+            const img = document.getElementById('main-preview');
+            img.style.opacity = '0';
+            setTimeout(() => {
+                img.src = url;
+                img.style.opacity = '1';
+            }, 150);
+
+            // Update thumbnail styles
+            const buttons = document.querySelectorAll('.flex-shrink-0');
+            buttons.forEach(btn => {
+                btn.classList.remove('preview-active', 'border-primary', 'border-2', 'shadow-md');
+                btn.classList.add('border-outline-variant', 'border');
+                btn.querySelector('div').classList.remove('bg-primary/90');
+                btn.querySelector('div').classList.add('bg-black/50');
+                btn.querySelector('img').classList.add('opacity-60');
+                btn.querySelector('img').classList.remove('opacity-100');
+            });
+
+            const activeBtn = event.currentTarget;
+            activeBtn.classList.add('preview-active', 'border-primary', 'border-2', 'shadow-md');
+            activeBtn.classList.remove('border-outline-variant', 'border');
+            activeBtn.querySelector('div').classList.add('bg-primary/90');
+            activeBtn.querySelector('div').classList.remove('bg-black/50');
+            activeBtn.querySelector('img').classList.remove('opacity-60');
+            activeBtn.querySelector('img').classList.add('opacity-100');
+        }
+
+        // Add some basic zoom interaction
+        let zoomLevel = 1;
+        const container = document.getElementById('preview-container');
+        document.querySelectorAll('button[title="Zoom In"]').forEach(btn => {
+            btn.onclick = () => {
+                zoomLevel += 0.1;
+                container.style.transform = `scale(${zoomLevel})`;
+            };
+        });
+        document.querySelectorAll('button[title="Zoom Out"]').forEach(btn => {
+            btn.onclick = () => {
+                if(zoomLevel > 0.5) {
+                    zoomLevel -= 0.1;
+                    container.style.transform = `scale(${zoomLevel})`;
+                }
+            };
+        });
+        document.querySelectorAll('button[title="Rotate"]').forEach(btn => {
+            let rotation = 0;
+            btn.onclick = () => {
+                rotation += 90;
+                container.style.transform = `scale(${zoomLevel}) rotate(${rotation}deg)`;
+            };
+        });
+    </script>
+</body></html>

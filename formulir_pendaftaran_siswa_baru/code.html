@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-tertiary-fixed-variant": "#07521d",
+                "on-secondary-fixed": "#001b3d",
+                "on-error-container": "#93000a",
+                "surface-dim": "#d8dadc",
+                "on-surface-variant": "#40493d",
+                "tertiary-fixed": "#abf4ac",
+                "surface-container-high": "#e6e8ea",
+                "surface-bright": "#f7f9fb",
+                "primary-fixed-dim": "#88d982",
+                "secondary-fixed": "#d6e3ff",
+                "surface-tint": "#1b6d24",
+                "error": "#ba1a1a",
+                "on-tertiary": "#ffffff",
+                "tertiary": "#1d622b",
+                "outline-variant": "#bfcaba",
+                "on-surface": "#191c1e",
+                "surface-container-highest": "#e0e3e5",
+                "on-secondary-container": "#003670",
+                "on-secondary": "#ffffff",
+                "on-primary-fixed": "#002204",
+                "on-primary-fixed-variant": "#005312",
+                "secondary-fixed-dim": "#a9c7ff",
+                "surface-container-low": "#f2f4f6",
+                "on-error": "#ffffff",
+                "on-secondary-fixed-variant": "#00468c",
+                "on-tertiary-container": "#c7ffc5",
+                "secondary-container": "#64a1ff",
+                "background": "#f7f9fb",
+                "tertiary-container": "#387b41",
+                "secondary": "#005db7",
+                "primary-fixed": "#a3f69c",
+                "on-primary-container": "#cbffc2",
+                "on-background": "#191c1e",
+                "inverse-primary": "#88d982",
+                "inverse-on-surface": "#eff1f3",
+                "surface-variant": "#e0e3e5",
+                "primary-container": "#2e7d32",
+                "tertiary-fixed-dim": "#90d792",
+                "primary": "#0d631b",
+                "surface": "#f7f9fb",
+                "on-primary": "#ffffff",
+                "surface-container-lowest": "#ffffff",
+                "inverse-surface": "#2d3133",
+                "outline": "#707a6c",
+                "surface-container": "#eceef0",
+                "error-container": "#ffdad6",
+                "on-tertiary-fixed": "#002107"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "md": "16px",
+                "3xl": "64px",
+                "gutter": "24px",
+                "container-max": "1280px",
+                "sm": "8px",
+                "2xl": "48px",
+                "lg": "24px",
+                "xl": "32px",
+                "base": "4px",
+                "xs": "4px"
+            },
+            "fontFamily": {
+                "headline-lg-mobile": ["Montserrat"],
+                "body-lg": ["Inter"],
+                "headline-lg": ["Montserrat"],
+                "headline-md": ["Montserrat"],
+                "headline-sm": ["Montserrat"],
+                "headline-xl": ["Montserrat"],
+                "body-sm": ["Inter"],
+                "label-md": ["Inter"],
+                "label-sm": ["Inter"],
+                "body-md": ["Inter"]
+            },
+            "fontSize": {
+                "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "600"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                "label-md": ["14px", {"lineHeight": "16px", "fontWeight": "600"}],
+                "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .step-active { animation: pulse 2s infinite; }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(13, 99, 27, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(13, 99, 27, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(13, 99, 27, 0); }
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md">
+<!-- TopNavBar -->
+<nav class="bg-surface/90 backdrop-blur-md border-b border-outline-variant/30 shadow-sm dock-full-width top-0 sticky z-50 h-20 flex justify-between items-center w-full px-gutter max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">SDIT Miftahul Ulum</span>
+</div>
+<div class="hidden md:flex items-center gap-lg">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Beranda</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-md text-label-md" href="#">Alur</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">FAQ</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Kontak</a>
+</div>
+<div class="flex items-center gap-md">
+<button class="hidden md:block text-primary font-label-md px-4 py-2 hover:bg-surface-container-low rounded-xl transition-all">Masuk</button>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-label-md hover:opacity-90 active:scale-95 transition-all">Daftar Sekarang</button>
+</div>
+</nav>
+<main class="flex-grow py-2xl px-gutter max-w-container-max mx-auto w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Left Sidebar: Progress Stepper -->
+<aside class="lg:col-span-3">
+<div class="sticky top-28 space-y-lg">
+<div class="bg-surface-container-low rounded-xl p-lg border border-outline-variant/20 shadow-sm">
+<h2 class="font-headline-sm text-headline-sm mb-lg text-primary">Progres Pendaftaran</h2>
+<div class="relative space-y-xl">
+<!-- Vertical Line -->
+<div class="absolute left-[15px] top-2 bottom-2 w-0.5 bg-outline-variant/30"></div>
+<!-- Step 1 -->
+<div class="relative flex items-start gap-md group">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center z-10 step-active">
+<span class="font-label-md">1</span>
+</div>
+<div>
+<p class="font-label-md text-primary">Data Siswa</p>
+<p class="font-body-sm text-on-surface-variant">Informasi identitas calon murid</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative flex items-start gap-md">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center z-10">
+<span class="font-label-md">2</span>
+</div>
+<div>
+<p class="font-label-md text-on-surface-variant">Data Orang Tua</p>
+<p class="font-body-sm text-on-surface-variant/60">Wali &amp; kontak darurat</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative flex items-start gap-md">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center z-10">
+<span class="font-label-md">3</span>
+</div>
+<div>
+<p class="font-label-md text-on-surface-variant">Upload Berkas</p>
+<p class="font-body-sm text-on-surface-variant/60">Ijazah, KK, &amp; Akta Lahir</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-tertiary-container/10 border border-tertiary/20 rounded-xl p-md">
+<div class="flex gap-sm items-center text-tertiary mb-xs">
+<span class="material-symbols-outlined text-md">info</span>
+<span class="font-label-md">Bantuan</span>
+</div>
+<p class="font-body-sm text-on-surface-variant">Butuh bantuan mengisi form? Hubungi Admin (WhatsApp)</p>
+</div>
+</div>
+</aside>
+<!-- Main Content: Form -->
+<div class="lg:col-span-9 space-y-lg">
+<header class="mb-xl">
+<h1 class="font-headline-xl text-headline-xl text-primary mb-xs">Formulir Data Siswa</h1>
+<p class="font-body-lg text-on-surface-variant">Silakan lengkapi data calon siswa dengan benar sesuai dokumen resmi (KK/Akta Lahir).</p>
+</header>
+<form class="space-y-xl" id="registrationForm">
+<!-- Section: Identitas Dasar -->
+<section class="bg-surface-container-lowest rounded-2xl p-xl shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-sm mb-lg border-b border-outline-variant/20 pb-md">
+<span class="material-symbols-outlined text-primary">person</span>
+<h3 class="font-headline-sm text-headline-sm">Identitas Dasar</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface-variant">NIK Siswa (16 Digit)</label>
+<input class="rounded-lg border-outline-variant focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all p-3 font-body-md" placeholder="Masukkan NIK sesuai KK" required="" type="text"/>
+<p class="text-xs text-on-surface-variant/60">Contoh: 327501XXXXXXXXXX</p>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface-variant">Nama Lengkap</label>
+<input class="rounded-lg border-outline-variant focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all p-3 font-body-md" placeholder="Nama sesuai Akta Lahir" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface-variant">Tempat Lahir</label>
+<input class="rounded-lg border-outline-variant focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all p-3 font-body-md" placeholder="Kota/Kabupaten" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface-variant">Tanggal Lahir</label>
+<input class="rounded-lg border-outline-variant focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all p-3 font-body-md" required="" type="date"/>
+</div>
+<div class="flex flex-col gap-xs md:col-span-2">
+<label class="font-label-md text-on-surface-variant">Jenis Kelamin</label>
+<div class="flex gap-lg">
+<label class="flex items-center gap-sm cursor-pointer group">
+<input class="text-primary focus:ring-primary h-5 w-5" name="gender" type="radio"/>
+<span class="group-hover:text-primary transition-colors">Laki-laki</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer group">
+<input class="text-primary focus:ring-primary h-5 w-5" name="gender" type="radio"/>
+<span class="group-hover:text-primary transition-colors">Perempuan</span>
+</label>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Alamat & Domisili -->
+<section class="bg-surface-container-lowest rounded-2xl p-xl shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-sm mb-lg border-b border-outline-variant/20 pb-md">
+<span class="material-symbols-outlined text-primary">home_pin</span>
+<h3 class="font-headline-sm text-headline-sm">Alamat &amp; Domisili</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<div class="flex flex-col gap-xs md:col-span-3">
+<label class="font-label-md text-on-surface-variant">Alamat Lengkap (Jalan, No. Rumah, RT/RW)</label>
+<textarea class="rounded-lg border-outline-variant focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all p-3 font-body-md" placeholder="Contoh: Jl. Melati No. 45, RT 02 RW 05" required="" rows="3"></textarea>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface-variant">Provinsi</label>
+<select class="rounded-lg border-outline-variant focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all p-3 font-body-md">
+<option>Jawa Barat</option>
+<option>DKI Jakarta</option>
+<option>Banten</option>
+</select>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface-variant">Kota / Kabupaten</label>
+<select class="rounded-lg border-outline-variant focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all p-3 font-body-md">
+<option>Depok</option>
+<option>Bekasi</option>
+<option>Bogor</option>
+</select>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface-variant">Kode Pos</label>
+<input class="rounded-lg border-outline-variant focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all p-3 font-body-md" placeholder="164XX" type="text"/>
+</div>
+</div>
+</section>
+<!-- Action Buttons -->
+<div class="flex flex-col md:flex-row justify-between items-center gap-md pt-xl border-t border-outline-variant/30">
+<button class="w-full md:w-auto flex items-center justify-center gap-sm text-primary font-label-md px-xl py-lg rounded-xl hover:bg-surface-container-high transition-all border border-primary/20" onclick="alert('Draft berhasil disimpan secara lokal.')" type="button">
+<span class="material-symbols-outlined">save</span>
+                            Simpan Sementara
+                        </button>
+<div class="flex w-full md:w-auto gap-md">
+<button class="flex-1 md:flex-none font-label-md px-xl py-lg text-on-surface-variant hover:bg-surface-container-low rounded-xl transition-all" type="button">
+                                Kembali
+                            </button>
+<button class="flex-1 md:flex-none bg-primary text-on-primary font-label-md px-3xl py-lg rounded-xl shadow-lg hover:shadow-primary/20 active:scale-95 transition-all" type="submit">
+                                Selanjutnya
+                            </button>
+</div>
+</div>
+</form>
+<!-- Status Feedback Overlay (Hidden) -->
+<div class="fixed bottom-10 left-1/2 -translate-x-1/2 z-[60] opacity-0 pointer-events-none transition-all duration-300" id="statusToast">
+<div class="bg-inverse-surface text-inverse-on-surface px-lg py-md rounded-full shadow-2xl flex items-center gap-md">
+<span class="material-symbols-outlined text-primary-fixed">check_circle</span>
+<span class="font-label-md">Berhasil disimpan ke draf</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest border-t border-outline-variant/50 w-full py-3xl mt-2xl">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-xl px-gutter max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<span class="font-headline-sm text-headline-sm font-bold text-primary mb-md block">SDIT Miftahul Ulum</span>
+<p class="font-body-sm text-on-surface-variant">Melayani pendidikan berbasis Qurani dan wawasan global untuk generasi masa depan yang unggul dan berakhlak mulia.</p>
+</div>
+<div>
+<h4 class="font-label-md text-primary mb-md">Sekolah</h4>
+<ul class="space-y-sm">
+<li><a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Tentang Sekolah</a></li>
+<li><a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Kurikulum</a></li>
+<li><a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Fasilitas</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-primary mb-md">Pendaftaran</h4>
+<ul class="space-y-sm">
+<li><a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Alur PPDB</a></li>
+<li><a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Syarat &amp; Ketentuan</a></li>
+<li><a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Biaya Pendidikan</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-primary mb-md">Kontak Kami</h4>
+<p class="font-body-sm text-on-surface-variant mb-xs">Jl. Musholla No. 12, Cinere, Depok</p>
+<p class="font-body-sm text-on-surface-variant">(021) 7788-9900</p>
+<div class="flex gap-md mt-md">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">social_leaderboard</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">camera_enhance</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">mail</span>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter mt-2xl pt-lg border-t border-outline-variant/20 flex flex-col md:flex-row justify-between items-center gap-md">
+<p class="font-label-sm text-on-surface-variant">© 2024 SDIT Miftahul Ulum - Melahirkan Generasi Qurani &amp; Berwawasan Global</p>
+<div class="flex gap-lg">
+<a class="font-label-sm text-on-surface-variant hover:underline decoration-primary underline-offset-4" href="#">Kebijakan Privasi</a>
+<a class="font-label-sm text-on-surface-variant hover:underline decoration-primary underline-offset-4" href="#">Bantuan</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile only) -->
+<div class="lg:hidden fixed bottom-0 w-full z-50 rounded-t-xl shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] bg-surface py-2 pb-safe flex justify-around items-center px-4">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-5 py-1 scale-90" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm-mobile">Beranda</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2" href="#">
+<span class="material-symbols-outlined">pending_actions</span>
+<span class="font-label-sm text-label-sm-mobile">Status</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-label-sm text-label-sm-mobile">Bayar</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm-mobile">Profil</span>
+</a>
+</div>
+<script>
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const toast = document.getElementById('statusToast');
+            toast.style.opacity = '1';
+            toast.style.transform = 'translate(-50%, -20px)';
+            
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translate(-50%, 0)';
+                alert('Pindah ke tahap berikutnya: Data Orang Tua');
+            }, 2000);
+        });
+
+        // Simple form field validation effect
+        const inputs = document.querySelectorAll('input, select, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('blur', () => {
+                if(input.required && !input.value) {
+                    input.classList.add('border-error');
+                    input.classList.remove('border-outline-variant');
+                } else {
+                    input.classList.remove('border-error');
+                    input.classList.add('border-outline-variant');
+                }
+            });
+        });
+    </script>
+</body></html>

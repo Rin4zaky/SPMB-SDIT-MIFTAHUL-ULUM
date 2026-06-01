@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Assessment Input - SDIT Miftahul Ulum</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#002107",
+                        "surface-variant": "#e0e3e5",
+                        "primary-fixed-dim": "#88d982",
+                        "on-secondary-fixed-variant": "#00468c",
+                        "surface-dim": "#d8dadc",
+                        "inverse-primary": "#88d982",
+                        "primary": "#0d631b",
+                        "background": "#f7f9fb",
+                        "surface-container": "#eceef0",
+                        "surface": "#f7f9fb",
+                        "tertiary-fixed": "#abf4ac",
+                        "surface-tint": "#1b6d24",
+                        "on-secondary-container": "#003670",
+                        "surface-bright": "#f7f9fb",
+                        "on-tertiary-fixed-variant": "#07521d",
+                        "on-surface": "#191c1e",
+                        "on-surface-variant": "#40493d",
+                        "on-primary-fixed": "#002204",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#a9c7ff",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#64a1ff",
+                        "tertiary": "#1d622b",
+                        "secondary": "#005db7",
+                        "primary-container": "#2e7d32",
+                        "on-primary-container": "#cbffc2",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#90d792",
+                        "primary-fixed": "#a3f69c",
+                        "inverse-surface": "#2d3133",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-primary-fixed-variant": "#005312",
+                        "surface-container-low": "#f2f4f6",
+                        "outline": "#707a6c",
+                        "on-background": "#191c1e",
+                        "tertiary-container": "#387b41",
+                        "secondary-fixed": "#d6e3ff",
+                        "on-tertiary-container": "#c7ffc5",
+                        "outline-variant": "#bfcaba",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#001b3d",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e6e8ea",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "container-max": "1280px",
+                        "base": "4px",
+                        "xl": "32px",
+                        "gutter": "24px",
+                        "lg": "24px",
+                        "3xl": "64px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "2xl": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Montserrat"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-xl": ["Montserrat"],
+                        "headline-sm": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "16px", "fontWeight": "600"}],
+                        "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<div class="flex min-h-screen">
+<!-- Sidebar Navigation (SideNavBar) -->
+<aside class="bg-surface-container-low dark:bg-surface-container h-screen w-72 flex flex-col fixed left-0 top-0 border-r border-outline-variant/20 shadow-md hidden lg:flex py-xl z-50">
+<div class="px-6 mb-2xl">
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary">SDIT Miftahul Ulum</h1>
+</div>
+<div class="flex-grow overflow-y-auto space-y-1">
+<div class="px-6 py-4 flex items-center gap-md">
+<img alt="Teacher Profile" class="w-12 h-12 rounded-full border-2 border-primary-fixed" data-alt="A professional headshot of a friendly female teacher wearing a modest headscarf, looking into the camera with a warm smile. The background is a blurred school environment with soft, natural lighting coming from a nearby window. The photography style is modern and high-key, using a warm color palette of greens and soft creams to convey trust and education." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXOTW50JwP9QLnKuj_kJI87VrCosmddK3af8VXRs0iJAzVXu3-L283rYiy13IYzBxyDmpEXlkMbLXsvaSGLfDodi7cXiSr7CE7La4LS1z_HzofJW_8J-vvRUq9UGLfBSp-6UYqXUtjmlgBxh4YtjhYQH-17mNl5Ga0PmrxB1uJktnj2dTW8Kbb3Ol8-3-1HCuYg5_AApT2KI_dEf0eV8K-wUG5M1FmD6hchOprAThbGKJ7dqH6EOfnnEjFNbp0l_KWQzak39yEa-0"/>
+<div>
+<p class="font-label-md text-on-surface">Ustadzah Sarah</p>
+<p class="font-label-sm text-on-surface-variant">Tim Observasi</p>
+</div>
+</div>
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-md bg-primary-container text-on-primary-container rounded-xl px-4 py-3 mx-2 my-1 translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person_book" style="font-variation-settings: 'FILL' 1;">person_book</span>
+<span class="font-label-md">Profil Siswa</span>
+</a>
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="font-label-md">Pembayaran</span>
+</a>
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span class="font-label-md">Dokumen</span>
+</a>
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="assignment_turned_in">assignment_turned_in</span>
+<span class="font-label-md">Hasil Seleksi</span>
+</a>
+</div>
+<div class="mt-auto px-2">
+<a class="flex items-center gap-md text-primary font-bold px-4 py-3 mx-2 mb-4 bg-tertiary-fixed/30 rounded-xl hover:bg-tertiary-fixed/50 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="font-label-md">Bantuan WhatsApp</span>
+</a>
+<div class="border-t border-outline-variant/30 pt-2">
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-md">Pengaturan</span>
+</a>
+<a class="flex items-center gap-md text-error px-4 py-3 mx-2 my-1 hover:bg-error-container/20 rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-label-md">Keluar</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 lg:ml-72 p-gutter md:p-2xl bg-background min-h-screen">
+<!-- Header Section -->
+<header class="mb-xl flex flex-col md:flex-row md:items-end justify-between gap-md">
+<div>
+<nav class="flex items-center gap-xs text-on-surface-variant font-label-sm mb-sm">
+<span>Penerimaan Siswa Baru</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span>Observasi Akademik</span>
+</nav>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-xs">Ahmad Fathoni</h2>
+<div class="flex items-center gap-md">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full font-label-sm">ID: PMB-2024-001</span>
+<span class="flex items-center gap-xs text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+                            Sesi 1: Observasi Akademik
+                        </span>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="px-lg py-3 rounded-lg border border-secondary text-secondary font-label-md hover:bg-secondary/5 transition-colors">
+                        Save as Draft
+                    </button>
+<button class="px-lg py-3 rounded-lg bg-primary text-on-primary font-label-md shadow-lg hover:bg-primary/90 transition-transform active:scale-95">
+                        Submit Final Assessment
+                    </button>
+</div>
+</header>
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-xl">
+<!-- Left Column: Assessment Sections -->
+<div class="xl:col-span-2 space-y-xl">
+<!-- Category 1: Calistung -->
+<section class="bg-surface-container-lowest rounded-xl p-xl shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-md mb-xl border-b border-outline-variant/30 pb-md">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">edit_note</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm">Kemampuan Baca Tulis (Calistung)</h3>
+</div>
+<div class="space-y-2xl">
+<!-- Criterion Item -->
+<div class="space-y-md">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-on-surface">Mengenal Huruf Hijaiyah &amp; Latin</label>
+<span class="text-on-surface-variant font-label-sm">Skor: 1-5</span>
+</div>
+<div class="flex gap-md">
+<template x-for="i in 5">
+<button class="flex-1 py-3 rounded-lg border border-outline-variant hover:border-primary hover:bg-primary/5 text-on-surface-variant hover:text-primary font-bold transition-all">
+                                            1
+                                        </button>
+</template>
+<!-- Manual Loop Replacement for static HTML -->
+<button class="flex-1 py-3 rounded-lg border border-outline-variant hover:border-primary hover:bg-primary/5 text-on-surface-variant hover:text-primary font-bold transition-all focus:bg-primary focus:text-white">1</button>
+<button class="flex-1 py-3 rounded-lg border border-outline-variant hover:border-primary hover:bg-primary/5 text-on-surface-variant hover:text-primary font-bold transition-all focus:bg-primary focus:text-white">2</button>
+<button class="flex-1 py-3 rounded-lg border border-outline-variant hover:border-primary hover:bg-primary/5 text-on-surface-variant hover:text-primary font-bold transition-all focus:bg-primary focus:text-white">3</button>
+<button class="flex-1 py-3 rounded-lg border border-outline-variant hover:border-primary hover:bg-primary-container hover:text-white bg-primary text-on-primary font-bold transition-all">4</button>
+<button class="flex-1 py-3 rounded-lg border border-outline-variant hover:border-primary hover:bg-primary/5 text-on-surface-variant hover:text-primary font-bold transition-all focus:bg-primary focus:text-white">5</button>
+</div>
+</div>
+<div class="space-y-md">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-on-surface">Kemampuan Menulis &amp; Mengeja</label>
+<span class="text-on-surface-variant font-label-sm">Skor: 1-5</span>
+</div>
+<div class="flex gap-md">
+<button class="flex-1 py-3 rounded-lg border border-outline-variant hover:bg-primary/5 transition-all">1</button>
+<button class="flex-1 py-3 rounded-lg border border-outline-variant hover:bg-primary/5 transition-all">2</button>
+<button class="flex-1 py-3 rounded-lg border border-primary-container bg-primary-container text-white font-bold transition-all">3</button>
+<button class="flex-1 py-3 rounded-lg border border-outline-variant hover:bg-primary/5 transition-all">4</button>
+<button class="flex-1 py-3 rounded-lg border border-outline-variant hover:bg-primary/5 transition-all">5</button>
+</div>
+</div>
+<div class="pt-md">
+<label class="block font-label-md text-on-surface mb-sm">Catatan Observasi Calistung</label>
+<textarea class="w-full rounded-xl border-outline-variant focus:border-primary focus:ring-primary/30 p-md min-h-[100px] placeholder:text-on-surface-variant/40 bg-surface-container-low" placeholder="Contoh: Sudah lancar membaca suku kata, namun masih ragu pada huruf 'ny' dan 'ng'..."></textarea>
+</div>
+</div>
+</section>
+<!-- Category 2: Hafalan -->
+<section class="bg-surface-container-lowest rounded-xl p-xl shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-md mb-xl border-b border-outline-variant/30 pb-md">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm">Hafalan Doa &amp; Surah</h3>
+</div>
+<div class="space-y-xl">
+<div class="p-md rounded-xl bg-surface-container-low flex justify-between items-center group hover:bg-surface-container-high transition-colors">
+<span class="font-body-md text-on-surface">Surah Al-Fatihah</span>
+<div class="flex items-center gap-lg">
+<label class="flex items-center gap-sm cursor-pointer">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary/20" name="fatihah" type="radio"/>
+<span class="font-label-md">Lancar</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary/20" name="fatihah" type="radio"/>
+<span class="font-label-md">Perlu Bimbingan</span>
+</label>
+</div>
+</div>
+<div class="p-md rounded-xl bg-surface-container-low flex justify-between items-center group hover:bg-surface-container-high transition-colors">
+<span class="font-body-md text-on-surface">Surah-surah Pendek (An-Nas s/d Al-Ikhlas)</span>
+<div class="flex items-center gap-lg">
+<label class="flex items-center gap-sm cursor-pointer">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary/20" name="pendek" type="radio"/>
+<span class="font-label-md">Lancar</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary/20" name="pendek" type="radio"/>
+<span class="font-label-md">Perlu Bimbingan</span>
+</label>
+</div>
+</div>
+<div class="p-md rounded-xl bg-surface-container-low flex justify-between items-center group hover:bg-surface-container-high transition-colors">
+<span class="font-body-md text-on-surface">Doa Harian (Makan, Tidur, Ortu)</span>
+<div class="flex items-center gap-lg">
+<label class="flex items-center gap-sm cursor-pointer">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary/20" name="doa" type="radio"/>
+<span class="font-label-md">Lancar</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary/20" name="doa" type="radio"/>
+<span class="font-label-md">Perlu Bimbingan</span>
+</label>
+</div>
+</div>
+</div>
+</section>
+<!-- Category 3: Perilaku -->
+<section class="bg-surface-container-lowest rounded-xl p-xl shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-md mb-xl border-b border-outline-variant/30 pb-md">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm">Perilaku &amp; Kemandirian</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
+<div class="space-y-md">
+<label class="font-label-md text-on-surface">Kemandirian (Tanpa Orang Tua)</label>
+<select class="w-full rounded-xl border-outline-variant focus:border-primary focus:ring-primary/30 p-md bg-surface-container-low">
+<option>Sangat Mandiri</option>
+<option>Mandiri</option>
+<option>Butuh Motivasi</option>
+<option>Masih Ditampingi</option>
+</select>
+</div>
+<div class="space-y-md">
+<label class="font-label-md text-on-surface">Interaksi Sosial</label>
+<select class="w-full rounded-xl border-outline-variant focus:border-primary focus:ring-primary/30 p-md bg-surface-container-low">
+<option>Sangat Aktif &amp; Sopan</option>
+<option>Aktif</option>
+<option>Pasif/Pendiam</option>
+<option>Kurang Kooperatif</option>
+</select>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Summary & Reference -->
+<div class="xl:col-span-1 space-y-xl">
+<!-- Final Recommendation Card -->
+<section class="bg-primary text-on-primary rounded-xl p-xl shadow-2xl sticky top-xl">
+<div class="flex items-center gap-md mb-lg">
+<span class="material-symbols-outlined text-[32px]">verified</span>
+<h3 class="font-headline-sm text-headline-sm">Kesimpulan &amp; Rekomendasi</h3>
+</div>
+<p class="font-body-sm mb-xl opacity-90">Berdasarkan hasil observasi menyeluruh, berikan keputusan akhir untuk calon siswa ini.</p>
+<div class="space-y-md mb-2xl">
+<label class="flex items-center gap-md p-md rounded-xl bg-white/10 hover:bg-white/20 cursor-pointer transition-all border border-white/20">
+<input class="w-5 h-5 text-secondary border-white/40 focus:ring-white/20 bg-transparent" name="rekom" type="radio"/>
+<div class="flex flex-col">
+<span class="font-label-md">Recommend (Direkomendasikan)</span>
+<span class="text-[11px] opacity-70">Memenuhi semua kriteria akademik &amp; sikap.</span>
+</div>
+</label>
+<label class="flex items-center gap-md p-md rounded-xl bg-white/10 hover:bg-white/20 cursor-pointer transition-all border border-white/20">
+<input class="w-5 h-5 text-secondary border-white/40 focus:ring-white/20 bg-transparent" name="rekom" type="radio"/>
+<div class="flex flex-col">
+<span class="font-label-md">Consider (Dipertimbangkan)</span>
+<span class="text-[11px] opacity-70">Memiliki potensi namun butuh bimbingan ekstra.</span>
+</div>
+</label>
+<label class="flex items-center gap-md p-md rounded-xl bg-white/10 hover:bg-white/20 cursor-pointer transition-all border border-white/20">
+<input class="w-5 h-5 text-secondary border-white/40 focus:ring-white/20 bg-transparent" name="rekom" type="radio"/>
+<div class="flex flex-col">
+<span class="font-label-md">Not Recommended</span>
+<span class="text-[11px] opacity-70">Belum memenuhi standar minimum kemandirian.</span>
+</div>
+</label>
+</div>
+<div class="space-y-md">
+<label class="font-label-md">Rangkuman Akhir (Opsional)</label>
+<textarea class="w-full rounded-xl bg-white/10 border-white/30 text-white placeholder:text-white/40 p-md min-h-[120px]" placeholder="Berikan alasan singkat untuk rekomendasi di atas..."></textarea>
+</div>
+<button class="w-full mt-xl py-4 rounded-xl bg-on-primary-container text-primary font-bold shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all">
+                            Submit Final Assessment
+                        </button>
+</section>
+<!-- Student Context Information -->
+<div class="bg-surface-container rounded-xl p-xl space-y-lg">
+<h4 class="font-label-md text-on-surface-variant flex items-center gap-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[20px]">info</span>
+                            Data Pendukung
+                        </h4>
+<div class="space-y-md">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant font-body-sm">Asal Sekolah:</span>
+<span class="font-label-md">TK Islam Al-Azhar 2</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant font-body-sm">Usia Saat Ini:</span>
+<span class="font-label-md">6 Tahun 4 Bulan</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant font-body-sm">Pilihan Kelas:</span>
+<span class="font-label-md">Reguler A</span>
+</div>
+</div>
+<div class="pt-md">
+<img class="w-full aspect-video rounded-lg object-cover shadow-inner opacity-80" data-alt="A brightly lit elementary classroom corner at SDIT Miftahul Ulum, with colorful educational posters on a soft green wall. Small wooden desks and chairs are arranged neatly, and sunlight streams through a large window showing green trees outside. The scene is calm, clean, and professional, reflecting a nurturing Islamic school environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm_Cg3ebkfD4y2qa7xxYXy97FYPW4wNuTO_hro3N4KwirpuRYSCPfr04WfdP1qxAZHG7ScxA9pfcGIU-5Mm10F0D5UW89uyYUtS9dJUCRA8T8sv6yhcisn066D_K8mz46UObbdQ2dkTW-0DaLfPoleHZbMyNJZmebOc3xZWjQVLYytwU7LRogjKuuStCbHIDJka7j1nYRC6F_vTisVSSqpgXxSgrOMmlmNGCNE5xXVSS-7aLiJOgR4IFAdTeUSUuPMPc6kiDkiCT8"/>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Bottom Navigation for Mobile (BottomNavBar) -->
+<nav class="lg:hidden fixed bottom-0 w-full z-50 rounded-t-xl bg-surface shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] flex justify-around items-center px-4 py-2 pb-safe">
+<div class="flex flex-col items-center justify-center text-on-surface-variant p-2">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm-mobile">Beranda</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-5 py-1 scale-90">
+<span class="material-symbols-outlined" data-icon="pending_actions" style="font-variation-settings: 'FILL' 1;">pending_actions</span>
+<span class="font-label-sm-mobile">Status</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant p-2">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="font-label-sm-mobile">Bayar</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant p-2">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm-mobile">Profil</span>
+</div>
+</nav>
+<script>
+        // Micro-interactions for button states
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', function() {
+                if(this.closest('.flex-1')) {
+                    // Score button logic
+                    const parent = this.parentElement;
+                    parent.querySelectorAll('button').forEach(b => {
+                        b.classList.remove('bg-primary', 'text-on-primary', 'font-bold', 'bg-primary-container', 'text-white');
+                        b.classList.add('text-on-surface-variant');
+                    });
+                    this.classList.add('bg-primary', 'text-on-primary', 'font-bold');
+                    this.classList.remove('text-on-surface-variant');
+                }
+            });
+        });
+
+        // Theme toggle or other light behaviors
+        console.log("Teacher Assessment UI Loaded - SDIT Miftahul Ulum");
+    </script>
+</body></html>

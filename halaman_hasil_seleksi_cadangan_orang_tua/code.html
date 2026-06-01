@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hasil Seleksi - SDIT Miftahul Ulum</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#387b41",
+                        "on-secondary-fixed": "#001b3d",
+                        "surface-container": "#eceef0",
+                        "primary-fixed": "#a3f69c",
+                        "primary-container": "#2e7d32",
+                        "secondary": "#005db7",
+                        "primary": "#0d631b",
+                        "outline": "#707a6c",
+                        "on-tertiary-container": "#c7ffc5",
+                        "inverse-on-surface": "#eff1f3",
+                        "outline-variant": "#bfcaba",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f2f4f6",
+                        "tertiary-fixed-dim": "#90d792",
+                        "on-secondary-container": "#003670",
+                        "on-primary-container": "#cbffc2",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-tint": "#1b6d24",
+                        "on-tertiary-fixed": "#002107",
+                        "on-tertiary-fixed-variant": "#07521d",
+                        "tertiary-fixed": "#abf4ac",
+                        "secondary-container": "#64a1ff",
+                        "on-secondary-fixed-variant": "#00468c",
+                        "secondary-fixed": "#d6e3ff",
+                        "inverse-surface": "#2d3133",
+                        "surface-dim": "#d8dadc",
+                        "surface-variant": "#e0e3e5",
+                        "on-surface-variant": "#40493d",
+                        "background": "#f7f9fb",
+                        "on-primary-fixed": "#002204",
+                        "secondary-fixed-dim": "#a9c7ff",
+                        "on-surface": "#191c1e",
+                        "primary-fixed-dim": "#88d982",
+                        "on-background": "#191c1e",
+                        "inverse-primary": "#88d982",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#f7f9fb",
+                        "surface": "#f7f9fb",
+                        "on-error": "#ffffff",
+                        "tertiary": "#1d622b",
+                        "on-primary-fixed-variant": "#005312",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "3xl": "64px",
+                        "2xl": "48px",
+                        "gutter": "24px",
+                        "sm": "8px",
+                        "xl": "32px",
+                        "container-max": "1280px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "headline-sm": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "headline-xl": ["Montserrat"],
+                        "body-sm": ["Inter"],
+                        "body-md": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background font-body-md text-on-surface">
+<!-- TopNavBar (Shared Component) -->
+<nav class="docked full-width top-0 sticky z-40 bg-surface/90 backdrop-blur-md shadow-sm border-b border-outline-variant/30 h-20">
+<div class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-full">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">SDIT Miftahul Ulum</div>
+<div class="hidden md:flex gap-xl">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Beranda</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Alur</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">FAQ</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Kontak</a>
+</div>
+<div class="flex gap-md">
+<button class="hidden md:block px-md py-sm rounded-lg font-label-md text-label-md border border-primary text-primary hover:bg-surface-container-low transition-all">Masuk</button>
+<button class="px-md py-sm rounded-lg font-label-md text-label-md bg-primary text-on-primary hover:opacity-90 transition-all scale-95 active:scale-90">Daftar Sekarang</button>
+</div>
+</div>
+</nav>
+<div class="flex max-w-container-max mx-auto min-h-[calc(100-5rem)]">
+<!-- SideNavBar (Shared Component) -->
+<aside class="hidden lg:flex flex-col justify-between py-xl h-screen w-72 sticky top-20 bg-surface-container-low border-r border-outline-variant/20">
+<div>
+<div class="px-gutter mb-xl">
+<div class="flex items-center gap-md mb-md">
+<img alt="Parent Profile" class="w-12 h-12 rounded-full object-cover" data-alt="A professional headshot of a middle-aged father smiling warmly, set against a soft blurred outdoor park background. The lighting is bright and natural, reflecting a clean, corporate yet friendly light-mode aesthetic with soft shadows and high-quality lens bokeh." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw22EF9Obizz7SdRyNT8k4CquCx-E1jzFVDILCtw1Kw1y2mHlrZ4rewGD5WU3ZF1MbVVPC5p42baWyJqeS8gzpLHZNzeZTg0zKtXoWDdSoOqeB99Sq0VbMAqnI91GlnqM5Fx6E_zjWWFFwwoKFXPNzPlS9IOfBQfhqlkZSeMuD_sjD6-BRX7YhmDdgUiZGRYn5jh58ue9YURnwgNFmTFJVkuc1MalnDLJc7ZaIx7GiOaWFkE9BfHa5ThBpL0CR6-OgJ9dJbI2B7gw"/>
+<div>
+<p class="font-headline-sm text-headline-sm text-primary">Walimurid Miftahul</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">ID: PMB-2024-001</p>
+</div>
+</div>
+</div>
+<nav>
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl" href="#">
+<span class="material-symbols-outlined">person_book</span>
+<span class="font-label-md text-label-md">Profil Siswa</span>
+</a>
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label-md text-label-md">Pembayaran</span>
+</a>
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-label-md text-label-md">Dokumen</span>
+</a>
+<a class="flex items-center gap-md bg-primary-container text-on-primary-container rounded-xl px-4 py-3 mx-2 my-1 translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined">assignment_turned_in</span>
+<span class="font-label-md text-label-md">Hasil Seleksi</span>
+</a>
+</nav>
+</div>
+<div class="px-2">
+<a class="flex items-center gap-md text-on-surface-variant px-4 py-3 mx-2 my-1 hover:bg-surface-container-high rounded-xl" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md text-label-md">Pengaturan</span>
+</a>
+<button class="w-full flex items-center gap-md text-error px-4 py-3 mx-2 my-1 hover:bg-error-container/20 rounded-xl">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label-md text-label-md">Keluar</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 p-gutter lg:p-xl">
+<!-- Hero Status Section -->
+<section class="mb-2xl">
+<div class="relative overflow-hidden rounded-2xl bg-secondary-container p-xl text-on-secondary-container shadow-sm">
+<div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-xl">
+<div class="max-w-2xl">
+<span class="inline-flex items-center px-4 py-1 rounded-full bg-surface-container-lowest text-secondary font-label-md mb-md">
+<span class="material-symbols-outlined text-[18px] mr-xs" style="font-variation-settings: 'FILL' 1;">pending_actions</span>
+                                Status: Cadangan (Waiting List)
+                            </span>
+<h1 class="font-headline-xl text-headline-xl mb-md">Tetap Semangat, Ayah &amp; Bunda!</h1>
+<p class="font-body-lg text-body-lg opacity-90">
+                                Berdasarkan hasil seleksi akademik dan wawancara, ananda saat ini berada dalam antrean cadangan. Kami sangat mengapresiasi potensi ananda dan akan segera menghubungi jika terdapat slot tersedia.
+                            </p>
+</div>
+<div class="flex-shrink-0 bg-surface-container-lowest/30 p-md rounded-2xl backdrop-blur-sm border border-white/20 text-center min-w-[180px]">
+<p class="font-label-sm text-label-sm uppercase tracking-wider mb-xs">Nomor Antrean</p>
+<p class="font-headline-xl text-[64px] leading-none font-bold">07</p>
+<p class="font-label-md text-label-md mt-sm">Dari 15 Cadangan</p>
+</div>
+</div>
+<!-- Decorative Background Element -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-primary/10 rounded-full blur-3xl"></div>
+</div>
+</section>
+<!-- Bento Grid Features -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg">
+<!-- Student Summary Card -->
+<div class="md:col-span-7 lg:col-span-8 bg-surface-container-lowest p-xl rounded-2xl shadow-sm border border-outline-variant/30">
+<div class="flex items-center justify-between mb-xl">
+<h2 class="font-headline-md text-headline-md flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">person_book</span>
+                            Ringkasan Profil Siswa
+                        </h2>
+<button class="text-primary font-label-md hover:underline">Detail Lengkap</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-xl">
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-3xl">child_care</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Nama Lengkap</p>
+<p class="font-label-md text-label-md">Muhammad Azka Pratama</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-3xl">school</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Program Pilihan</p>
+<p class="font-label-md text-label-md">Regular Full-Day Class</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-3xl">military_tech</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Skor Seleksi</p>
+<p class="font-label-md text-label-md">88 / 100 (Sangat Baik)</p>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-3xl">calendar_today</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Tanggal Seleksi</p>
+<p class="font-label-md text-label-md">15 Februari 2024</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Next Steps Card -->
+<div class="md:col-span-5 lg:col-span-4 bg-tertiary-container p-xl rounded-2xl text-on-tertiary-container shadow-lg flex flex-col">
+<h2 class="font-headline-md text-headline-md mb-lg">Langkah Selanjutnya</h2>
+<ul class="space-y-lg flex-grow">
+<li class="flex gap-md">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-on-tertiary-container text-tertiary-container flex items-center justify-center font-bold">1</div>
+<p class="font-body-md">Pantau status secara berkala melalui dashboard ini setiap hari Senin.</p>
+</li>
+<li class="flex gap-md">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-on-tertiary-container text-tertiary-container flex items-center justify-center font-bold">2</div>
+<p class="font-body-md">Pastikan nomor WhatsApp aktif untuk menerima notifikasi mendadak.</p>
+</li>
+<li class="flex gap-md">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-on-tertiary-container text-tertiary-container flex items-center justify-center font-bold">3</div>
+<p class="font-body-md">Konfirmasi kesediaan menunggu melalui tombol bantuan jika diperlukan.</p>
+</li>
+</ul>
+<button class="mt-xl w-full py-md bg-on-tertiary-container text-tertiary-container rounded-xl font-label-md hover:brightness-110 transition-all flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">chat</span>
+                        Hubungi Admin Admission
+                    </button>
+</div>
+<!-- FAQ Section -->
+<div class="md:col-span-12 bg-surface-container-lowest p-xl rounded-2xl shadow-sm border border-outline-variant/30">
+<h2 class="font-headline-md text-headline-md mb-xl flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">help_outline</span>
+                        Pertanyaan Umum (FAQ) Cadangan
+                    </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<div class="p-lg rounded-xl bg-surface-container-low border border-outline-variant/20">
+<h3 class="font-label-md text-label-md mb-sm text-primary">Apa itu status "Cadangan"?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Status ini berarti ananda memenuhi kriteria lulus namun kuota kelas saat ini sudah penuh. Ananda akan diprioritaskan jika ada calon siswa yang mengundurkan diri.</p>
+</div>
+<div class="p-lg rounded-xl bg-surface-container-low border border-outline-variant/20">
+<h3 class="font-label-md text-label-md mb-sm text-primary">Kapan pengumuman akhir diberikan?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kami akan memberikan pembaruan status paling lambat 2 minggu sebelum tahun ajaran baru dimulai, atau segera setelah slot tersedia.</p>
+</div>
+<div class="p-lg rounded-xl bg-surface-container-low border border-outline-variant/20">
+<h3 class="font-label-md text-label-md mb-sm text-primary">Apakah nomor antrean bisa berubah?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ya, nomor antrean akan maju secara otomatis jika pendaftar di atas ananda diterima atau membatalkan pendaftaran.</p>
+</div>
+<div class="p-lg rounded-xl bg-surface-container-low border border-outline-variant/20">
+<h3 class="font-label-md text-label-md mb-sm text-primary">Apa yang harus saya lakukan sekarang?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Anda tidak perlu melakukan pendaftaran ulang. Cukup pastikan dokumen sudah lengkap agar proses verifikasi cepat saat slot tersedia.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- BottomNavBar (Mobile Shared Component) -->
+<nav class="lg:hidden fixed bottom-0 w-full z-50 rounded-t-xl shadow-2xl bg-surface py-2 pb-safe border-t border-outline-variant/20">
+<div class="flex justify-around items-center px-4 w-full">
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-[10px]">Beranda</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-5 py-1 scale-90" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">pending_actions</span>
+<span class="font-label-sm text-[10px]">Status</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-label-sm text-[10px]">Bayar</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-[10px]">Profil</span>
+</a>
+</div>
+</nav>
+<!-- Footer (Shared Component) -->
+<footer class="w-full py-3xl bg-surface-container-highest border-t border-outline-variant/50">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-xl px-gutter max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="font-headline-sm text-headline-sm font-bold text-primary mb-md">SDIT Miftahul Ulum</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Melahirkan Generasi Qurani &amp; Berwawasan Global melalui pendidikan holistik dan modern.</p>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-md">Tautan Cepat</h4>
+<ul class="space-y-sm">
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Tentang Sekolah</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Kurikulum</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Fasilitas</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-md">Bantuan</h4>
+<ul class="space-y-sm">
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Kontak Kami</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Kebijakan Privasi</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Syarat &amp; Ketentuan</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-md">Ikuti Kami</h4>
+<div class="flex gap-md">
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+</div>
+<div class="mt-2xl text-center px-gutter">
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-70">© 2024 SDIT Miftahul Ulum - Melahirkan Generasi Qurani &amp; Berwawasan Global</p>
+</div>
+</footer>
+<!-- FAB for Support (Mobile/Contextual) -->
+<button class="lg:hidden fixed bottom-24 right-6 w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center hover:scale-105 active:scale-95 transition-all z-40">
+<span class="material-symbols-outlined">contact_support</span>
+</button>
+</body></html>
